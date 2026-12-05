@@ -1,9 +1,12 @@
 {
-  "version": "7.0.0",
-  "size_mb": "",
-  "total_bytes": 0,
-  "changelog": "",
+  "version": "7.0.1",
+  "size_mb": "3409",
+  "total_bytes": 3574231537,
+  "changelog": "Note (7.0.0 → 7.0.1): After downloading, flash /sdcard/Android/data/com.onyxrom.updater/files/OnyxROM_OTA.zip manually in OrangeFox (software updates is fixed from 7.0.1 onwards).\n\n• Added 60 FPS to Front Camera\n• Fixed reboots on some carriers\n• Fixed headphone jack not working\n• Fixed Dual Messenger\n• Added fingerprint gestures\n• Added front flash in front camera video mode\n• System apps come pre-compiled so the phone won't lag in the first setup\n• Updated charging logo\n• Fixed Battery usage statistics\n• Fixed apps not being added into deep sleep (manually)\n• Added Samsung Continuity Service (so Samsung ecosystem related features could work)",
   "download_url": "",
-  "download_urls": [],
-  "sha256": ""
+  "download_urls": [
+    "https://github.com/eyge102/onyx-upd/releases/download/v7.0.1/OnyxROM_OFFICIAL_7.0.1_20261205_a7y18lte-sign.zip.part1",
+    "https://github.com/eyge102/onyx-upd/releases/download/v7.0.1/OnyxROM_OFFICIAL_7.0.1_20261205_a7y18lte-sign.zip.part2"
+  ],
+  "sha256": "3e88e36d21b038f1fb9b7cbffec80b58008915e39bc9eb5e16d64979d046b13e"
 }
