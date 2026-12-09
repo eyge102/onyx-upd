@@ -2,7 +2,7 @@
   "version": "7.0.2",
   "size_mb": "3361",
   "total_bytes": 3524650260,
-  "changelog": "• Fixed graphical glitches on aftermarket displays\n• Fixed mobile networks menu not working\n• Fixed sound being low on calls\n• Fixed USB-OTG not working\n• Fixed charging time prediction",
+  "changelog": "Note (7.0.1 → 7.0.2): After downloading, if OrangeFox doesn't flash automatically, flash /sdcard/Android/data/com.onyxrom.updater/files/OnyxROM_OTA.zip manually in OrangeFox (automatic OTA install is fixed from 7.0.2 onwards).\n\n• Fixed graphical glitches on aftermarket displays\n• Fixed mobile networks menu not working\n• Fixed sound being low on calls\n• Fixed USB-OTG not working\n• Fixed charging time prediction",
   "download_url": "",
   "download_urls": [
     "https://github.com/eyge102/onyx-upd/releases/download/v7.0.2/OnyxROM_OFFICIAL_7.0.2_20261209_a7y18lte-sign.zip.part1",
